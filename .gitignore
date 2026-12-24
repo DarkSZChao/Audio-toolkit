@@ -1,0 +1,15 @@
+# ignore python project folders
+*__pycache__/
+*.idea/
+*.py[cod]
+.venv/
+
+# ignore Microsoft temp files
+~$*
+
+/.build/
+/music/*
+!/music/.gitkeep
+
+
+

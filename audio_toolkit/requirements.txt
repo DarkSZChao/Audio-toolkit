@@ -1,0 +1,4 @@
+mutagen>=1.47,<2
+pypinyin>=0.56,<1
+numpy>=1.26,<3
+pywin32>=306; sys_platform == "win32"
