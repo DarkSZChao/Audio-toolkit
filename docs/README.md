@@ -34,6 +34,5 @@ Audio-toolkit/
 ├── audio_toolkit/      Menu, audio tools and iTunes integration
 ├── docs/               English and Chinese guides
 ├── music/              Working folder
-├── tests/              Automated tests
 └── .build/             Local tools, environment, backups and reports
 ```
