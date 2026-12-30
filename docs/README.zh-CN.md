@@ -31,7 +31,7 @@
 ```text
 Audio-toolkit/
 ├── Audio Toolkit.cmd   双击启动
-├── src/audio_toolkit/  菜单、音频工具和 iTunes 功能
+├── src/                菜单、音频工具和 iTunes 功能
 ├── docs/               中英文说明
 ├── music/              音乐工作目录
 └── .build/             本地工具、虚拟环境、备份和报告

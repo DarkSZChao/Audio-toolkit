@@ -24,10 +24,9 @@ if errorlevel 1 (
 python -m venv ".build\venv"
 if errorlevel 1 goto failed
 :ready
-set "PYTHONPATH=%CD%\src"
-"%VENV_PY%" -m audio_toolkit.bootstrap
+"%VENV_PY%" -m src.bootstrap
 if errorlevel 1 goto failed
-"%VENV_PY%" -m audio_toolkit %*
+"%VENV_PY%" -m src %*
 if errorlevel 1 goto failed
 popd
 exit /b 0

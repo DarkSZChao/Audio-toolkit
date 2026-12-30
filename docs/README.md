@@ -31,7 +31,7 @@ Put tracks in `music/`, double-click **Audio Toolkit.cmd** and choose a number. 
 ```text
 Audio-toolkit/
 ├── Audio Toolkit.cmd   Windows launcher
-├── src/audio_toolkit/  Menu, audio tools and iTunes integration
+├── src/                Menu, audio tools and iTunes integration
 ├── docs/               English and Chinese guides
 ├── music/              Working folder
 └── .build/             Local tools, environment, backups and reports
